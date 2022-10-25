@@ -1,4 +1,4 @@
-# Entidades
+## Person
 
 ```dart
 class Person {
@@ -16,12 +16,16 @@ class Person {
 }
 ```
 
+## Reader
+
 ```dart
 class Reader extends Person {
 	List<Book> wishList;
 	List<Book> rentedList;
 }
 ```
+
+## Employee
 
 ```dart
 class Employee extends Person {
@@ -31,6 +35,8 @@ class Employee extends Person {
 	Date endDate;
 }
 ```
+
+## Book
 
 ```dart
 class Book {
@@ -46,10 +52,13 @@ class Book {
 	List<Reader> readers;
 }
 ```
+## Genre Enum
 
 ```dart
 enum GenreEnum {comedy, technology, drama, horror, romance, ...}
 ```
+
+## Publishing
 
 ```dart
 class Publishing {
