@@ -1,5 +1,3 @@
-# API
-
 ### Configurações Gerais[](https://docs.isitsafe.com.br/docs/desenvolvimento/mobile/api/#configura%C3%A7%C3%B5es-gerais)
 
 **Host-Local:** [http://localhost:8080](http://localhost:8080/)
