@@ -1,6 +1,6 @@
 # MyLib - Sistema de Administração de Bibliotecas
 
-### Equipe: Ester Mabel, Dmitry Rocha e Yllo Luís
+**Equipe: Ester Mabel, Dmitry Rocha e Yllo Luís**
 
 Uma biblioteca local de uma cidade no interior da Bahia deseja desenvolver um sistema para melhorar seu controle sobre os livros disponíveis para aluguel e quem os alugou, além do mantimento interno do controle de funcionários.
 
